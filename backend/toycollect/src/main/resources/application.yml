@@ -24,7 +24,7 @@ spring:
             enable: true
 
 jwt:
-  secretKey: ih67YD1YLVcK0rp95jchoOuw7hGgmH/NR7EC4yOfUI0=
+  secretKey: 
 
 fileUpload:
   rootPath: *\src\main\resources\static\uploads
